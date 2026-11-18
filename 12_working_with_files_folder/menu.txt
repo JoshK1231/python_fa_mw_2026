@@ -1,0 +1,5 @@
+COFFEE : latte, espresso, mocha
+PRICES : short, tall, grande, venti
+MILK : whole, reduced fat, almond, skim
+FLAVORS : vanilla, mocha, caramel, pumpkin spice
+SHOTS : single, double, triple
